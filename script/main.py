@@ -1,0 +1,1 @@
+# Script utama analisis GIS
